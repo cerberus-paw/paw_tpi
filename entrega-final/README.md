@@ -3,7 +3,8 @@
 Cierre del Trabajo Práctico Integrador de **Programación en Ambiente Web** (11086 — UNLu).
 El alcance es el de la [propuesta de la entrega 1](../entrega-1/): los cinco subsistemas
 funcionando y publicados. El código está en los repositorios de la organización, con el tag
-`entrega-final` (versión 1.0.0):
+`entrega-final` (versión 1.0.0). Las correcciones del 26/11 están en la versión 1.1.0 (tag
+`v1.1.0`), que es la que está publicada:
 
 | Qué | Dónde |
 | --- | --- |
@@ -57,14 +58,24 @@ La arquitectura, el modelo de objetos y el DER de la versión 1.0.0, con los cin
 
 ![DER conceptual](diagramas/der-conceptual.png)
 
-![DER con atributos](diagramas/der-con-atributos.png)
+Las tablas, una página por subsistema:
+
+![Tablas de cuentas](diagramas/der-tablas-cuentas.png)
+
+![Tablas de programación](diagramas/der-tablas-programacion.png)
+
+![Tablas de funciones](diagramas/der-tablas-funciones.png)
+
+![Tablas de moderación](diagramas/der-tablas-moderacion.png)
+
+![Tablas de recaudación](diagramas/der-tablas-recaudacion.png)
 
 | Archivo | Qué es |
 | --- | --- |
 | [`diagramas/arquitectura.excalidraw`](diagramas/arquitectura.excalidraw) | Arquitectura, editable en [Excalidraw](https://excalidraw.com) |
 | [`diagramas/por-dentro-de-un-subsistema.excalidraw`](diagramas/por-dentro-de-un-subsistema.excalidraw) | Las capas de un subsistema, también en Excalidraw |
 | [`diagramas/modelo-de-objetos.mmd`](diagramas/modelo-de-objetos.mmd) | Modelo de objetos en [Mermaid](https://mermaid.live): el de la [entrega 2](../entrega-2/) puesto al día con las clases del código |
-| [`diagramas/der.drawio`](diagramas/der.drawio) | DER conceptual y con atributos, editable en [draw.io](https://app.diagrams.net), como el de la [entrega 3](../entrega-3/) |
+| [`diagramas/der.drawio`](diagramas/der.drawio) | DER conceptual y las tablas de cada subsistema, editable en [draw.io](https://app.diagrams.net), como el de la [entrega 3](../entrega-3/) |
 
 ## Integrantes — Grupo Cerberus
 
