@@ -4,7 +4,9 @@ Cierre del Trabajo Práctico Integrador de **Programación en Ambiente Web** (11
 El alcance es el de la [propuesta de la entrega 1](../entrega-1/): los cinco subsistemas
 funcionando y publicados. El código está en los repositorios de la organización, con el tag
 `entrega-final` (versión 1.0.0). Las correcciones del 26/11 están en la versión 1.1.0 (tag
-`v1.1.0`), que es la que está publicada:
+`v1.1.0`). La publicada es la 1.1.1 (tag `v1.1.1`), que no cambia nada del sitio: el CD pasó a
+correr dentro de la CI, para que cada despliegue figure con la rama que publica (antes, el de
+producción figuraba como de `dev`), y dos pruebas de punta a punta dejaron de depender de la fecha:
 
 | Qué | Dónde |
 | --- | --- |
