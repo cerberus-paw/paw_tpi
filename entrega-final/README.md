@@ -79,6 +79,16 @@ Las tablas, una página por subsistema:
 | [`diagramas/modelo-de-objetos.mmd`](diagramas/modelo-de-objetos.mmd) | Modelo de objetos en [Mermaid](https://mermaid.live): el de la [entrega 2](../entrega-2/) puesto al día con las clases del código |
 | [`diagramas/der.drawio`](diagramas/der.drawio) | DER conceptual y las tablas de cada subsistema, editable en [draw.io](https://app.diagrams.net), como el de la [entrega 3](../entrega-3/) |
 
+## Uso de inteligencia artificial
+
+Claude Code (Anthropic) se usó para:
+
+- escribir y corregir código del back y del front (controladores, servicios, migraciones, plantillas Twig, CSS y JavaScript) en los cinco subsistemas;
+- las pruebas de PHPUnit y Playwright, la CI/CD y el despliegue en AWS;
+- la documentación.
+
+Cada cambio salió de una tarea de Jira, fue en su propio PR con la CI en verde y se probó a mano antes de darlo por terminado. Las decisiones de diseño, el modelo de datos y las reglas del negocio son del grupo.
+
 ## Integrantes — Grupo Cerberus
 
 - Salvador Baez
